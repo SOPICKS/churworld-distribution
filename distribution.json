@@ -823,17 +823,17 @@
           }
         },
         {
-          "id": "churworld.mods:churu-music-client-1.2.1:1.0.0@jar",
-          "name": "churu-music-client-1.2.1",
+          "id": "churworld.mods:churu-music-client-1.3.0:1.0.0@jar",
+          "name": "churu-music-client-1.3.0",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "path": "churu-music-client-1.2.1.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f36b6813494933ef09c0e9d3274c3d26ba3026ba/files/mods/churu-music-client-1.2.1.jar",
-            "size": 34820379,
-            "MD5": "ceb057df224e31802df4dd03702d964f"
+            "path": "churu-music-client-1.3.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ab41678e1094b829ad54ebc4e8243c69c63a4e80/files/mods/churu-music-client-1.3.0.jar",
+            "size": 34815483,
+            "MD5": "15daac4f53382b0455cfa63b309841a0"
           }
         },
         {
@@ -973,6 +973,20 @@
             "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f5f79370aa596bd28ac244a2c0c3ce1e42bd8af7/files/mods/churu_paint-0.1.0-preview.3.jar",
             "size": 2500945,
             "MD5": "65f00c312163b9cf8ff52388a26d7b43"
+          }
+        },
+        {
+          "id": "churworld.mods:churu-playlist-bank-1.0.0:1.0.0@jar",
+          "name": "churu-playlist-bank-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "path": "churu-playlist-bank-1.0.0.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/ab41678e1094b829ad54ebc4e8243c69c63a4e80/files/mods/churu-playlist-bank-1.0.0.jar",
+            "size": 16622299,
+            "MD5": "d9eb12fe24c2194d1d82d0a11b986624"
           }
         }
       ]
