@@ -742,14 +742,14 @@
           }
         },
         {
-          "id": "churworld.mods:churworkshop-client-1.0.7:1.0.0@jar",
-          "name": "churworkshop-client-1.0.7",
+          "id": "churworld.mods:churworkshop-client-1.0.8:1.0.0@jar",
+          "name": "churworkshop-client-1.0.8",
           "type": "FabricMod",
           "artifact": {
-            "path": "churworkshop-client-1.0.7.jar",
-            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/8122d6f4ea59d170c3fbca197c0a586e0ecfc62a/files/mods/churworkshop-client-1.0.7.jar",
-            "size": 325408,
-            "MD5": "0e9ff67248b7a360a1405dc35804123f"
+            "path": "churworkshop-client-1.0.8.jar",
+            "url": "https://raw.githubusercontent.com/dlworn5434/churworld-distribution/f4b2f0c2ed2d2fc6e8ed34496ed3ffef5c0075c0/files/mods/churworkshop-client-1.0.8.jar",
+            "size": 328039,
+            "MD5": "261eb438facc536182fcb35a6f3fb483"
           }
         },
         {
